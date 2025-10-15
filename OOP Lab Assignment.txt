@@ -1,0 +1,6 @@
+OOPS Lab Assignment
+
+​1. How can you implement a Stack Abstract Data Type (ADT) in Java?
+2. How do you implement a Queue ADT in Java?
+3. What is the implementation of a Linked List ADT in Java? 
+4. How would you write a Java program for a Binary Search Tree (BST) ADT?
